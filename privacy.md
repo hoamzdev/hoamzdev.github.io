@@ -1,4 +1,3 @@
-# Privacy Policy - Gieo Quẻ Xin Xăm
 
 Last updated: December 26, 2026
 Developer: hoamzdev
